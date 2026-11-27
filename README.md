@@ -33,8 +33,8 @@ It must print a version number.
 The trained model is stored in this repository (using Git LFS), so one download gets everything. Use the address from the green **Code** button (or click **Fork** first and use your own fork's address):
 ```bash
 git lfs install
-git clone https://github.com/OWNER/cyberguard.git
-cd cyberguard
+git clone https://github.com/Rishikesavan0129/cyber-guard.git
+cd cyber-guard
 ls -lh models/best
 ```
 `model.safetensors` must be about **130 MB**. If it is only a few bytes, run `git lfs pull`. If `git lfs` is not found: `sudo apt-get install git-lfs` (Ubuntu/WSL) or `brew install git-lfs` (macOS), then repeat.
