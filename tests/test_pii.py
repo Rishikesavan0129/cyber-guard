@@ -1,0 +1,25 @@
+from app.normalize import normalize_text
+from app.pii import redact, verhoeff_check_digit, verhoeff_ok
+
+
+def test_phone_email_masked():
+    out, found = redact("call 9876543210 or a@b.com")
+    assert out == "call [REDACTED_PII] or [REDACTED_PII]"
+    assert set(found) == {"PHONE", "EMAIL"}
+
+
+def test_aadhaar_checksum():
+    base = "23456789012"
+    valid = base + verhoeff_check_digit(base)
+    assert verhoeff_ok(valid)
+    assert redact(f"id {valid}")[1] == ["AADHAAR"]
+    assert redact("order 123456789012 shipped")[1] == []
+
+
+def test_hard_negatives_untouched():
+    for t in ["the year 2024 was great", "price Rs 12,500", "version 2.4.1", "scored 98.5 marks", "300.1.1.1 is no ip"]:
+        assert redact(t)[1] == [], t
+
+
+def test_normalize():
+    assert normalize_text("RT @a: sooooo good http://x.co/abc @bob") == "sooo good http @user"

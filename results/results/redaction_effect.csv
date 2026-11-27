@@ -1,0 +1,7 @@
+model,test_version,macro_f1
+baseline_char_tfidf,original test set,0.404
+baseline_char_tfidf,"fake PII added, not protected",0.4101
+baseline_char_tfidf,"fake PII added, then redacted",0.3934
+best_transformer,original test set,0.3917
+best_transformer,"fake PII added, not protected",0.3905
+best_transformer,"fake PII added, then redacted",0.393

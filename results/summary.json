@@ -1,0 +1,37 @@
+{
+  "data_source": "kaggle",
+  "baseline": {
+    "macro_f1": 0.8481395855960051,
+    "accuracy": 0.85557004201072
+  },
+  "transformer": {
+    "macro_f1": 0.8671183009112248,
+    "accuracy": 0.8742575691728234,
+    "train_seconds": 510.5,
+    "device": "cuda"
+  },
+  "pii": {
+    "leaked_after_redaction": 0,
+    "negatives_wrongly_masked": 0
+  },
+  "security": {
+    "no token -> 401": 401,
+    "forged token -> 401": 401,
+    "valid token -> 200": 200,
+    "oversize input -> 422": 422,
+    "allowed_200": 29,
+    "blocked_429": 11
+  },
+  "latency": {
+    "baseline": {
+      "p50_ms": 2.11,
+      "p95_ms": 2.32,
+      "req_per_sec": 468.4
+    },
+    "transformer": {
+      "p50_ms": 9.28,
+      "p95_ms": 10.461,
+      "req_per_sec": 106.4
+    }
+  }
+}

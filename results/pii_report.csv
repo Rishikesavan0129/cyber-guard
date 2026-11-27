@@ -1,0 +1,5 @@
+pii_type,precision,recall,tp,fp,fn
+EMAIL,1.0,1.0,100,0,0
+AADHAAR,1.0,1.0,100,0,0
+PHONE,1.0,1.0,100,0,0
+IPV4,1.0,1.0,100,0,0

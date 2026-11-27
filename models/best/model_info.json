@@ -1,0 +1,14 @@
+{
+  "model": "distilbert-base-uncased",
+  "key": "english_distilbert",
+  "val_macro_f1": 0.4044043936525368,
+  "labels": [
+    "Not_offensive",
+    "Offensive_Targeted_Insult_Group",
+    "Offensive_Targeted_Insult_Individual",
+    "Offensive_Targeted_Insult_Other",
+    "Offensive_Untargetede"
+  ],
+  "safe_label": "Not_offensive",
+  "max_len": 64
+}

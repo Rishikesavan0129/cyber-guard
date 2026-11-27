@@ -1,0 +1,9 @@
+,precision,recall,f1-score,support
+Not_offensive,0.903,0.834,0.867,4251.0
+Offensive_Targeted_Insult_Group,0.246,0.329,0.281,426.0
+Offensive_Targeted_Insult_Individual,0.355,0.412,0.381,396.0
+Offensive_Targeted_Insult_Other,0.0,0.0,0.0,77.0
+Offensive_Untargetede,0.368,0.513,0.429,487.0
+accuracy,0.727,0.727,0.727,0.727
+macro avg,0.374,0.418,0.392,5637.0
+weighted avg,0.756,0.727,0.739,5637.0

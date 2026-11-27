@@ -1,0 +1,98 @@
+{
+  "data": {
+    "source": "offenseval_dravidian (Tamil-English)",
+    "labels": [
+      "Not_offensive",
+      "Offensive_Targeted_Insult_Group",
+      "Offensive_Targeted_Insult_Individual",
+      "Offensive_Targeted_Insult_Other",
+      "Offensive_Untargetede"
+    ],
+    "train": 26303,
+    "val": 5636,
+    "test": 5637
+  },
+  "comparison": [
+    {
+      "model": "baseline_char_tfidf",
+      "seed": 0,
+      "macro_f1": 0.40399185830453216,
+      "weighted_f1": 0.7123219814183092,
+      "accuracy": 0.676246230264325,
+      "offensive_vs_not_f1": 0.6354935739677331,
+      "train_seconds": NaN
+    },
+    {
+      "model": "english_distilbert",
+      "seed": 42,
+      "macro_f1": 0.39169293561321333,
+      "weighted_f1": 0.7390823687092158,
+      "accuracy": 0.7273372361185028,
+      "offensive_vs_not_f1": 0.6489980607627667,
+      "train_seconds": 182.5
+    },
+    {
+      "model": "xlm_roberta",
+      "seed": 42,
+      "macro_f1": 0.3992936900287477,
+      "weighted_f1": 0.7438606163794305,
+      "accuracy": 0.7342558098279226,
+      "offensive_vs_not_f1": 0.6542605288932419,
+      "train_seconds": 505.4
+    },
+    {
+      "model": "muril",
+      "seed": 42,
+      "macro_f1": 0.27951526809830846,
+      "weighted_f1": 0.7088310815014459,
+      "accuracy": 0.7188220684761398,
+      "offensive_vs_not_f1": 0.6502145922746781,
+      "train_seconds": 459.7
+    }
+  ],
+  "redaction_effect": [
+    {
+      "model": "baseline_char_tfidf",
+      "test_version": "original test set",
+      "macro_f1": 0.404
+    },
+    {
+      "model": "baseline_char_tfidf",
+      "test_version": "fake PII added, not protected",
+      "macro_f1": 0.4101
+    },
+    {
+      "model": "baseline_char_tfidf",
+      "test_version": "fake PII added, then redacted",
+      "macro_f1": 0.3934
+    },
+    {
+      "model": "best_transformer",
+      "test_version": "original test set",
+      "macro_f1": 0.3917
+    },
+    {
+      "model": "best_transformer",
+      "test_version": "fake PII added, not protected",
+      "macro_f1": 0.3905
+    },
+    {
+      "model": "best_transformer",
+      "test_version": "fake PII added, then redacted",
+      "macro_f1": 0.393
+    }
+  ],
+  "latency": {
+    "device": "cuda",
+    "baseline_char_tfidf": {
+      "p50_ms": 2.05,
+      "p95_ms": 2.37,
+      "req_per_sec": 478.5
+    },
+    "best_transformer": {
+      "p50_ms": 6.27,
+      "p95_ms": 7.38,
+      "req_per_sec": 155.6
+    }
+  }
+}

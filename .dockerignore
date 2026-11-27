@@ -1,0 +1,12 @@
+.git
+.venv
+wheels
+results
+notebooks
+docs
+tests
+models
+*.zip
+.env
+__pycache__
+.pytest_cache

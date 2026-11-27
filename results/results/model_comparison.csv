@@ -1,0 +1,7 @@
+,macro_f1,macro_f1,weighted_f1,weighted_f1,accuracy,accuracy,offensive_vs_not_f1,offensive_vs_not_f1
+,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,
+baseline_char_tfidf,0.404,,0.7123,,0.6762,,0.6355,
+english_distilbert,0.3917,,0.7391,,0.7273,,0.649,
+muril,0.2795,,0.7088,,0.7188,,0.6502,
+xlm_roberta,0.3993,,0.7439,,0.7343,,0.6543,

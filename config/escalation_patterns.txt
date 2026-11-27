@@ -1,0 +1,7 @@
+# One regular expression per line. Matching text is routed to a human with a supportive response.
+# Native Tamil and Tanglish speakers on the team should extend this list and review it.
+\bkill myself\b
+\bwant to die\b
+\bend my life\b
+\bsuicid
+\bhurt myself\b
