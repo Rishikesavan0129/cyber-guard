@@ -1,0 +1,9 @@
+,,macro_f1,macro_f1,macro_f1,off_vs_not_f1,off_vs_not_f1,off_vs_not_f1
+,,mean,std,count,mean,std,count
+model,treatment,,,,,,
+baseline_char_tfidf,weights,0.4117,,1,0.6482,,1
+distilbert,focal+weights,0.3679,0.0052,3,0.6087,0.0068,3
+distilbert,weights,0.3668,0.0042,5,0.6088,0.0052,5
+distilbert,weights+threshold,0.3694,0.0054,5,0.6125,0.005,5
+xlm_roberta,weights,0.3661,0.0116,5,0.6171,0.0157,5
+xlm_roberta,weights+threshold,0.3697,0.0123,5,0.623,0.0155,5

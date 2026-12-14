@@ -1,0 +1,4 @@
+model,seed,macro_f1,ci_lo,ci_hi
+baseline_char_tfidf,0,0.4117,0.3924,0.4315
+distilbert,42,0.3704,0.3542,0.3878
+xlm_roberta,42,0.3815,0.3642,0.3997

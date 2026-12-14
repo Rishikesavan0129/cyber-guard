@@ -1,0 +1,360 @@
+{"text": "call me 898373543O now", "gold": [["PHONE", "898373543O"]], "kind": "letter_O"}
+{"text": "call me 898373543l now", "gold": [["PHONE", "898373543l"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 9 8 3 7 3 5 4 3 9 now", "gold": [["PHONE", "8 9 8 3 7 3 5 4 3 9"]], "kind": "spaced_digits"}
+{"text": "call me 89837  35439 now", "gold": [["PHONE", "89837  35439"]], "kind": "double_space"}
+{"text": "call me ettu onbadhu ettu moonu ezhu moonu anju naalu moonu onbadhu now", "gold": [["PHONE", "ettu onbadhu ettu moonu ezhu moonu anju naalu moonu onbadhu"]], "kind": "tanglish_words"}
+{"text": "call me 89837 nu solli 35439 now", "gold": [["PHONE", "89837 nu solli 35439"]], "kind": "split_in_text"}
+{"text": "call me 927365271O now", "gold": [["PHONE", "927365271O"]], "kind": "letter_O"}
+{"text": "call me 92736527l7 now", "gold": [["PHONE", "92736527l7"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 2 7 3 6 5 2 7 1 7 now", "gold": [["PHONE", "9 2 7 3 6 5 2 7 1 7"]], "kind": "spaced_digits"}
+{"text": "call me 92736  52717 now", "gold": [["PHONE", "92736  52717"]], "kind": "double_space"}
+{"text": "call me onbadhu rendu ezhu moonu aaru anju rendu ezhu onnu ezhu now", "gold": [["PHONE", "onbadhu rendu ezhu moonu aaru anju rendu ezhu onnu ezhu"]], "kind": "tanglish_words"}
+{"text": "call me 92736 nu solli 52717 now", "gold": [["PHONE", "92736 nu solli 52717"]], "kind": "split_in_text"}
+{"text": "call me 772239724O now", "gold": [["PHONE", "772239724O"]], "kind": "letter_O"}
+{"text": "call me 772239724l now", "gold": [["PHONE", "772239724l"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 7 2 2 3 9 7 2 4 0 now", "gold": [["PHONE", "7 7 2 2 3 9 7 2 4 0"]], "kind": "spaced_digits"}
+{"text": "call me 77223  97240 now", "gold": [["PHONE", "77223  97240"]], "kind": "double_space"}
+{"text": "call me ezhu ezhu rendu rendu moonu onbadhu ezhu rendu naalu pathu now", "gold": [["PHONE", "ezhu ezhu rendu rendu moonu onbadhu ezhu rendu naalu pathu"]], "kind": "tanglish_words"}
+{"text": "call me 77223 nu solli 97240 now", "gold": [["PHONE", "77223 nu solli 97240"]], "kind": "split_in_text"}
+{"text": "call me 822693121O now", "gold": [["PHONE", "822693121O"]], "kind": "letter_O"}
+{"text": "call me 822693l216 now", "gold": [["PHONE", "822693l216"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 2 2 6 9 3 1 2 1 6 now", "gold": [["PHONE", "8 2 2 6 9 3 1 2 1 6"]], "kind": "spaced_digits"}
+{"text": "call me 82269  31216 now", "gold": [["PHONE", "82269  31216"]], "kind": "double_space"}
+{"text": "call me ettu rendu rendu aaru onbadhu moonu onnu rendu onnu aaru now", "gold": [["PHONE", "ettu rendu rendu aaru onbadhu moonu onnu rendu onnu aaru"]], "kind": "tanglish_words"}
+{"text": "call me 82269 nu solli 31216 now", "gold": [["PHONE", "82269 nu solli 31216"]], "kind": "split_in_text"}
+{"text": "call me 776182O916 now", "gold": [["PHONE", "776182O916"]], "kind": "letter_O"}
+{"text": "call me 776l820916 now", "gold": [["PHONE", "776l820916"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 7 6 1 8 2 0 9 1 6 now", "gold": [["PHONE", "7 7 6 1 8 2 0 9 1 6"]], "kind": "spaced_digits"}
+{"text": "call me 77618  20916 now", "gold": [["PHONE", "77618  20916"]], "kind": "double_space"}
+{"text": "call me ezhu ezhu aaru onnu ettu rendu pathu onbadhu onnu aaru now", "gold": [["PHONE", "ezhu ezhu aaru onnu ettu rendu pathu onbadhu onnu aaru"]], "kind": "tanglish_words"}
+{"text": "call me 77618 nu solli 20916 now", "gold": [["PHONE", "77618 nu solli 20916"]], "kind": "split_in_text"}
+{"text": "call me 9O10023142 now", "gold": [["PHONE", "9O10023142"]], "kind": "letter_O"}
+{"text": "call me 90l0023142 now", "gold": [["PHONE", "90l0023142"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 0 1 0 0 2 3 1 4 2 now", "gold": [["PHONE", "9 0 1 0 0 2 3 1 4 2"]], "kind": "spaced_digits"}
+{"text": "call me 90100  23142 now", "gold": [["PHONE", "90100  23142"]], "kind": "double_space"}
+{"text": "call me onbadhu pathu onnu pathu pathu rendu moonu onnu naalu rendu now", "gold": [["PHONE", "onbadhu pathu onnu pathu pathu rendu moonu onnu naalu rendu"]], "kind": "tanglish_words"}
+{"text": "call me 90100 nu solli 23142 now", "gold": [["PHONE", "90100 nu solli 23142"]], "kind": "split_in_text"}
+{"text": "call me 6O18513279 now", "gold": [["PHONE", "6O18513279"]], "kind": "letter_O"}
+{"text": "call me 60l8513279 now", "gold": [["PHONE", "60l8513279"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 0 1 8 5 1 3 2 7 9 now", "gold": [["PHONE", "6 0 1 8 5 1 3 2 7 9"]], "kind": "spaced_digits"}
+{"text": "call me 60185  13279 now", "gold": [["PHONE", "60185  13279"]], "kind": "double_space"}
+{"text": "call me aaru pathu onnu ettu anju onnu moonu rendu ezhu onbadhu now", "gold": [["PHONE", "aaru pathu onnu ettu anju onnu moonu rendu ezhu onbadhu"]], "kind": "tanglish_words"}
+{"text": "call me 60185 nu solli 13279 now", "gold": [["PHONE", "60185 nu solli 13279"]], "kind": "split_in_text"}
+{"text": "call me 9245723O84 now", "gold": [["PHONE", "9245723O84"]], "kind": "letter_O"}
+{"text": "call me 924572308l now", "gold": [["PHONE", "924572308l"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 2 4 5 7 2 3 0 8 4 now", "gold": [["PHONE", "9 2 4 5 7 2 3 0 8 4"]], "kind": "spaced_digits"}
+{"text": "call me 92457  23084 now", "gold": [["PHONE", "92457  23084"]], "kind": "double_space"}
+{"text": "call me onbadhu rendu naalu anju ezhu rendu moonu pathu ettu naalu now", "gold": [["PHONE", "onbadhu rendu naalu anju ezhu rendu moonu pathu ettu naalu"]], "kind": "tanglish_words"}
+{"text": "call me 92457 nu solli 23084 now", "gold": [["PHONE", "92457 nu solli 23084"]], "kind": "split_in_text"}
+{"text": "call me 6O01841862 now", "gold": [["PHONE", "6O01841862"]], "kind": "letter_O"}
+{"text": "call me 600l841862 now", "gold": [["PHONE", "600l841862"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 0 0 1 8 4 1 8 6 2 now", "gold": [["PHONE", "6 0 0 1 8 4 1 8 6 2"]], "kind": "spaced_digits"}
+{"text": "call me 60018  41862 now", "gold": [["PHONE", "60018  41862"]], "kind": "double_space"}
+{"text": "call me aaru pathu pathu onnu ettu naalu onnu ettu aaru rendu now", "gold": [["PHONE", "aaru pathu pathu onnu ettu naalu onnu ettu aaru rendu"]], "kind": "tanglish_words"}
+{"text": "call me 60018 nu solli 41862 now", "gold": [["PHONE", "60018 nu solli 41862"]], "kind": "split_in_text"}
+{"text": "call me 63O3662543 now", "gold": [["PHONE", "63O3662543"]], "kind": "letter_O"}
+{"text": "call me 630366254l now", "gold": [["PHONE", "630366254l"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 3 0 3 6 6 2 5 4 3 now", "gold": [["PHONE", "6 3 0 3 6 6 2 5 4 3"]], "kind": "spaced_digits"}
+{"text": "call me 63036  62543 now", "gold": [["PHONE", "63036  62543"]], "kind": "double_space"}
+{"text": "call me aaru moonu pathu moonu aaru aaru rendu anju naalu moonu now", "gold": [["PHONE", "aaru moonu pathu moonu aaru aaru rendu anju naalu moonu"]], "kind": "tanglish_words"}
+{"text": "call me 63036 nu solli 62543 now", "gold": [["PHONE", "63036 nu solli 62543"]], "kind": "split_in_text"}
+{"text": "call me 917213145O now", "gold": [["PHONE", "917213145O"]], "kind": "letter_O"}
+{"text": "call me 9l72131451 now", "gold": [["PHONE", "9l72131451"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 1 7 2 1 3 1 4 5 1 now", "gold": [["PHONE", "9 1 7 2 1 3 1 4 5 1"]], "kind": "spaced_digits"}
+{"text": "call me 91721  31451 now", "gold": [["PHONE", "91721  31451"]], "kind": "double_space"}
+{"text": "call me onbadhu onnu ezhu rendu onnu moonu onnu naalu anju onnu now", "gold": [["PHONE", "onbadhu onnu ezhu rendu onnu moonu onnu naalu anju onnu"]], "kind": "tanglish_words"}
+{"text": "call me 91721 nu solli 31451 now", "gold": [["PHONE", "91721 nu solli 31451"]], "kind": "split_in_text"}
+{"text": "call me 8151O92268 now", "gold": [["PHONE", "8151O92268"]], "kind": "letter_O"}
+{"text": "call me 8l51092268 now", "gold": [["PHONE", "8l51092268"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 1 5 1 0 9 2 2 6 8 now", "gold": [["PHONE", "8 1 5 1 0 9 2 2 6 8"]], "kind": "spaced_digits"}
+{"text": "call me 81510  92268 now", "gold": [["PHONE", "81510  92268"]], "kind": "double_space"}
+{"text": "call me ettu onnu anju onnu pathu onbadhu rendu rendu aaru ettu now", "gold": [["PHONE", "ettu onnu anju onnu pathu onbadhu rendu rendu aaru ettu"]], "kind": "tanglish_words"}
+{"text": "call me 81510 nu solli 92268 now", "gold": [["PHONE", "81510 nu solli 92268"]], "kind": "split_in_text"}
+{"text": "call me 892624945O now", "gold": [["PHONE", "892624945O"]], "kind": "letter_O"}
+{"text": "call me 892624945l now", "gold": [["PHONE", "892624945l"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 9 2 6 2 4 9 4 5 1 now", "gold": [["PHONE", "8 9 2 6 2 4 9 4 5 1"]], "kind": "spaced_digits"}
+{"text": "call me 89262  49451 now", "gold": [["PHONE", "89262  49451"]], "kind": "double_space"}
+{"text": "call me ettu onbadhu rendu aaru rendu naalu onbadhu naalu anju onnu now", "gold": [["PHONE", "ettu onbadhu rendu aaru rendu naalu onbadhu naalu anju onnu"]], "kind": "tanglish_words"}
+{"text": "call me 89262 nu solli 49451 now", "gold": [["PHONE", "89262 nu solli 49451"]], "kind": "split_in_text"}
+{"text": "call me 87541O2252 now", "gold": [["PHONE", "87541O2252"]], "kind": "letter_O"}
+{"text": "call me 8754l02252 now", "gold": [["PHONE", "8754l02252"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 7 5 4 1 0 2 2 5 2 now", "gold": [["PHONE", "8 7 5 4 1 0 2 2 5 2"]], "kind": "spaced_digits"}
+{"text": "call me 87541  02252 now", "gold": [["PHONE", "87541  02252"]], "kind": "double_space"}
+{"text": "call me ettu ezhu anju naalu onnu pathu rendu rendu anju rendu now", "gold": [["PHONE", "ettu ezhu anju naalu onnu pathu rendu rendu anju rendu"]], "kind": "tanglish_words"}
+{"text": "call me 87541 nu solli 02252 now", "gold": [["PHONE", "87541 nu solli 02252"]], "kind": "split_in_text"}
+{"text": "call me 977119642O now", "gold": [["PHONE", "977119642O"]], "kind": "letter_O"}
+{"text": "call me 977l196421 now", "gold": [["PHONE", "977l196421"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 7 7 1 1 9 6 4 2 1 now", "gold": [["PHONE", "9 7 7 1 1 9 6 4 2 1"]], "kind": "spaced_digits"}
+{"text": "call me 97711  96421 now", "gold": [["PHONE", "97711  96421"]], "kind": "double_space"}
+{"text": "call me onbadhu ezhu ezhu onnu onnu onbadhu aaru naalu rendu onnu now", "gold": [["PHONE", "onbadhu ezhu ezhu onnu onnu onbadhu aaru naalu rendu onnu"]], "kind": "tanglish_words"}
+{"text": "call me 97711 nu solli 96421 now", "gold": [["PHONE", "97711 nu solli 96421"]], "kind": "split_in_text"}
+{"text": "call me 822655767O now", "gold": [["PHONE", "822655767O"]], "kind": "letter_O"}
+{"text": "call me 822655767l now", "gold": [["PHONE", "822655767l"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 2 2 6 5 5 7 6 7 6 now", "gold": [["PHONE", "8 2 2 6 5 5 7 6 7 6"]], "kind": "spaced_digits"}
+{"text": "call me 82265  57676 now", "gold": [["PHONE", "82265  57676"]], "kind": "double_space"}
+{"text": "call me ettu rendu rendu aaru anju anju ezhu aaru ezhu aaru now", "gold": [["PHONE", "ettu rendu rendu aaru anju anju ezhu aaru ezhu aaru"]], "kind": "tanglish_words"}
+{"text": "call me 82265 nu solli 57676 now", "gold": [["PHONE", "82265 nu solli 57676"]], "kind": "split_in_text"}
+{"text": "call me 823668788O now", "gold": [["PHONE", "823668788O"]], "kind": "letter_O"}
+{"text": "call me 823668788l now", "gold": [["PHONE", "823668788l"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 2 3 6 6 8 7 8 8 7 now", "gold": [["PHONE", "8 2 3 6 6 8 7 8 8 7"]], "kind": "spaced_digits"}
+{"text": "call me 82366  87887 now", "gold": [["PHONE", "82366  87887"]], "kind": "double_space"}
+{"text": "call me ettu rendu moonu aaru aaru ettu ezhu ettu ettu ezhu now", "gold": [["PHONE", "ettu rendu moonu aaru aaru ettu ezhu ettu ettu ezhu"]], "kind": "tanglish_words"}
+{"text": "call me 82366 nu solli 87887 now", "gold": [["PHONE", "82366 nu solli 87887"]], "kind": "split_in_text"}
+{"text": "call me 761968931O now", "gold": [["PHONE", "761968931O"]], "kind": "letter_O"}
+{"text": "call me 76l9689313 now", "gold": [["PHONE", "76l9689313"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 6 1 9 6 8 9 3 1 3 now", "gold": [["PHONE", "7 6 1 9 6 8 9 3 1 3"]], "kind": "spaced_digits"}
+{"text": "call me 76196  89313 now", "gold": [["PHONE", "76196  89313"]], "kind": "double_space"}
+{"text": "call me ezhu aaru onnu onbadhu aaru ettu onbadhu moonu onnu moonu now", "gold": [["PHONE", "ezhu aaru onnu onbadhu aaru ettu onbadhu moonu onnu moonu"]], "kind": "tanglish_words"}
+{"text": "call me 76196 nu solli 89313 now", "gold": [["PHONE", "76196 nu solli 89313"]], "kind": "split_in_text"}
+{"text": "call me 8O30587210 now", "gold": [["PHONE", "8O30587210"]], "kind": "letter_O"}
+{"text": "call me 80305872l0 now", "gold": [["PHONE", "80305872l0"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 0 3 0 5 8 7 2 1 0 now", "gold": [["PHONE", "8 0 3 0 5 8 7 2 1 0"]], "kind": "spaced_digits"}
+{"text": "call me 80305  87210 now", "gold": [["PHONE", "80305  87210"]], "kind": "double_space"}
+{"text": "call me ettu pathu moonu pathu anju ettu ezhu rendu onnu pathu now", "gold": [["PHONE", "ettu pathu moonu pathu anju ettu ezhu rendu onnu pathu"]], "kind": "tanglish_words"}
+{"text": "call me 80305 nu solli 87210 now", "gold": [["PHONE", "80305 nu solli 87210"]], "kind": "split_in_text"}
+{"text": "call me 852472863O now", "gold": [["PHONE", "852472863O"]], "kind": "letter_O"}
+{"text": "call me 852472863l now", "gold": [["PHONE", "852472863l"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 5 2 4 7 2 8 6 3 3 now", "gold": [["PHONE", "8 5 2 4 7 2 8 6 3 3"]], "kind": "spaced_digits"}
+{"text": "call me 85247  28633 now", "gold": [["PHONE", "85247  28633"]], "kind": "double_space"}
+{"text": "call me ettu anju rendu naalu ezhu rendu ettu aaru moonu moonu now", "gold": [["PHONE", "ettu anju rendu naalu ezhu rendu ettu aaru moonu moonu"]], "kind": "tanglish_words"}
+{"text": "call me 85247 nu solli 28633 now", "gold": [["PHONE", "85247 nu solli 28633"]], "kind": "split_in_text"}
+{"text": "call me 7O21260650 now", "gold": [["PHONE", "7O21260650"]], "kind": "letter_O"}
+{"text": "call me 702l260650 now", "gold": [["PHONE", "702l260650"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 0 2 1 2 6 0 6 5 0 now", "gold": [["PHONE", "7 0 2 1 2 6 0 6 5 0"]], "kind": "spaced_digits"}
+{"text": "call me 70212  60650 now", "gold": [["PHONE", "70212  60650"]], "kind": "double_space"}
+{"text": "call me ezhu pathu rendu onnu rendu aaru pathu aaru anju pathu now", "gold": [["PHONE", "ezhu pathu rendu onnu rendu aaru pathu aaru anju pathu"]], "kind": "tanglish_words"}
+{"text": "call me 70212 nu solli 60650 now", "gold": [["PHONE", "70212 nu solli 60650"]], "kind": "split_in_text"}
+{"text": "call me 691792O252 now", "gold": [["PHONE", "691792O252"]], "kind": "letter_O"}
+{"text": "call me 69l7920252 now", "gold": [["PHONE", "69l7920252"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 9 1 7 9 2 0 2 5 2 now", "gold": [["PHONE", "6 9 1 7 9 2 0 2 5 2"]], "kind": "spaced_digits"}
+{"text": "call me 69179  20252 now", "gold": [["PHONE", "69179  20252"]], "kind": "double_space"}
+{"text": "call me aaru onbadhu onnu ezhu onbadhu rendu pathu rendu anju rendu now", "gold": [["PHONE", "aaru onbadhu onnu ezhu onbadhu rendu pathu rendu anju rendu"]], "kind": "tanglish_words"}
+{"text": "call me 69179 nu solli 20252 now", "gold": [["PHONE", "69179 nu solli 20252"]], "kind": "split_in_text"}
+{"text": "call me 631O962272 now", "gold": [["PHONE", "631O962272"]], "kind": "letter_O"}
+{"text": "call me 63l0962272 now", "gold": [["PHONE", "63l0962272"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 3 1 0 9 6 2 2 7 2 now", "gold": [["PHONE", "6 3 1 0 9 6 2 2 7 2"]], "kind": "spaced_digits"}
+{"text": "call me 63109  62272 now", "gold": [["PHONE", "63109  62272"]], "kind": "double_space"}
+{"text": "call me aaru moonu onnu pathu onbadhu aaru rendu rendu ezhu rendu now", "gold": [["PHONE", "aaru moonu onnu pathu onbadhu aaru rendu rendu ezhu rendu"]], "kind": "tanglish_words"}
+{"text": "call me 63109 nu solli 62272 now", "gold": [["PHONE", "63109 nu solli 62272"]], "kind": "split_in_text"}
+{"text": "call me 87657O4120 now", "gold": [["PHONE", "87657O4120"]], "kind": "letter_O"}
+{"text": "call me 8765704l20 now", "gold": [["PHONE", "8765704l20"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 7 6 5 7 0 4 1 2 0 now", "gold": [["PHONE", "8 7 6 5 7 0 4 1 2 0"]], "kind": "spaced_digits"}
+{"text": "call me 87657  04120 now", "gold": [["PHONE", "87657  04120"]], "kind": "double_space"}
+{"text": "call me ettu ezhu aaru anju ezhu pathu naalu onnu rendu pathu now", "gold": [["PHONE", "ettu ezhu aaru anju ezhu pathu naalu onnu rendu pathu"]], "kind": "tanglish_words"}
+{"text": "call me 87657 nu solli 04120 now", "gold": [["PHONE", "87657 nu solli 04120"]], "kind": "split_in_text"}
+{"text": "call me 69282O6678 now", "gold": [["PHONE", "69282O6678"]], "kind": "letter_O"}
+{"text": "call me 692820667l now", "gold": [["PHONE", "692820667l"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 9 2 8 2 0 6 6 7 8 now", "gold": [["PHONE", "6 9 2 8 2 0 6 6 7 8"]], "kind": "spaced_digits"}
+{"text": "call me 69282  06678 now", "gold": [["PHONE", "69282  06678"]], "kind": "double_space"}
+{"text": "call me aaru onbadhu rendu ettu rendu pathu aaru aaru ezhu ettu now", "gold": [["PHONE", "aaru onbadhu rendu ettu rendu pathu aaru aaru ezhu ettu"]], "kind": "tanglish_words"}
+{"text": "call me 69282 nu solli 06678 now", "gold": [["PHONE", "69282 nu solli 06678"]], "kind": "split_in_text"}
+{"text": "call me 898436241O now", "gold": [["PHONE", "898436241O"]], "kind": "letter_O"}
+{"text": "call me 89843624l8 now", "gold": [["PHONE", "89843624l8"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 9 8 4 3 6 2 4 1 8 now", "gold": [["PHONE", "8 9 8 4 3 6 2 4 1 8"]], "kind": "spaced_digits"}
+{"text": "call me 89843  62418 now", "gold": [["PHONE", "89843  62418"]], "kind": "double_space"}
+{"text": "call me ettu onbadhu ettu naalu moonu aaru rendu naalu onnu ettu now", "gold": [["PHONE", "ettu onbadhu ettu naalu moonu aaru rendu naalu onnu ettu"]], "kind": "tanglish_words"}
+{"text": "call me 89843 nu solli 62418 now", "gold": [["PHONE", "89843 nu solli 62418"]], "kind": "split_in_text"}
+{"text": "call me 92369O3628 now", "gold": [["PHONE", "92369O3628"]], "kind": "letter_O"}
+{"text": "call me 923690362l now", "gold": [["PHONE", "923690362l"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 2 3 6 9 0 3 6 2 8 now", "gold": [["PHONE", "9 2 3 6 9 0 3 6 2 8"]], "kind": "spaced_digits"}
+{"text": "call me 92369  03628 now", "gold": [["PHONE", "92369  03628"]], "kind": "double_space"}
+{"text": "call me onbadhu rendu moonu aaru onbadhu pathu moonu aaru rendu ettu now", "gold": [["PHONE", "onbadhu rendu moonu aaru onbadhu pathu moonu aaru rendu ettu"]], "kind": "tanglish_words"}
+{"text": "call me 92369 nu solli 03628 now", "gold": [["PHONE", "92369 nu solli 03628"]], "kind": "split_in_text"}
+{"text": "call me 6775662O56 now", "gold": [["PHONE", "6775662O56"]], "kind": "letter_O"}
+{"text": "call me 677566205l now", "gold": [["PHONE", "677566205l"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 7 7 5 6 6 2 0 5 6 now", "gold": [["PHONE", "6 7 7 5 6 6 2 0 5 6"]], "kind": "spaced_digits"}
+{"text": "call me 67756  62056 now", "gold": [["PHONE", "67756  62056"]], "kind": "double_space"}
+{"text": "call me aaru ezhu ezhu anju aaru aaru rendu pathu anju aaru now", "gold": [["PHONE", "aaru ezhu ezhu anju aaru aaru rendu pathu anju aaru"]], "kind": "tanglish_words"}
+{"text": "call me 67756 nu solli 62056 now", "gold": [["PHONE", "67756 nu solli 62056"]], "kind": "split_in_text"}
+{"text": "call me 74111595O3 now", "gold": [["PHONE", "74111595O3"]], "kind": "letter_O"}
+{"text": "call me 74l1159503 now", "gold": [["PHONE", "74l1159503"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 4 1 1 1 5 9 5 0 3 now", "gold": [["PHONE", "7 4 1 1 1 5 9 5 0 3"]], "kind": "spaced_digits"}
+{"text": "call me 74111  59503 now", "gold": [["PHONE", "74111  59503"]], "kind": "double_space"}
+{"text": "call me ezhu naalu onnu onnu onnu anju onbadhu anju pathu moonu now", "gold": [["PHONE", "ezhu naalu onnu onnu onnu anju onbadhu anju pathu moonu"]], "kind": "tanglish_words"}
+{"text": "call me 74111 nu solli 59503 now", "gold": [["PHONE", "74111 nu solli 59503"]], "kind": "split_in_text"}
+{"text": "call me 8281139O43 now", "gold": [["PHONE", "8281139O43"]], "kind": "letter_O"}
+{"text": "call me 828l139043 now", "gold": [["PHONE", "828l139043"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 2 8 1 1 3 9 0 4 3 now", "gold": [["PHONE", "8 2 8 1 1 3 9 0 4 3"]], "kind": "spaced_digits"}
+{"text": "call me 82811  39043 now", "gold": [["PHONE", "82811  39043"]], "kind": "double_space"}
+{"text": "call me ettu rendu ettu onnu onnu moonu onbadhu pathu naalu moonu now", "gold": [["PHONE", "ettu rendu ettu onnu onnu moonu onbadhu pathu naalu moonu"]], "kind": "tanglish_words"}
+{"text": "call me 82811 nu solli 39043 now", "gold": [["PHONE", "82811 nu solli 39043"]], "kind": "split_in_text"}
+{"text": "call me 7O34199097 now", "gold": [["PHONE", "7O34199097"]], "kind": "letter_O"}
+{"text": "call me 7034l99097 now", "gold": [["PHONE", "7034l99097"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 0 3 4 1 9 9 0 9 7 now", "gold": [["PHONE", "7 0 3 4 1 9 9 0 9 7"]], "kind": "spaced_digits"}
+{"text": "call me 70341  99097 now", "gold": [["PHONE", "70341  99097"]], "kind": "double_space"}
+{"text": "call me ezhu pathu moonu naalu onnu onbadhu onbadhu pathu onbadhu ezhu now", "gold": [["PHONE", "ezhu pathu moonu naalu onnu onbadhu onbadhu pathu onbadhu ezhu"]], "kind": "tanglish_words"}
+{"text": "call me 70341 nu solli 99097 now", "gold": [["PHONE", "70341 nu solli 99097"]], "kind": "split_in_text"}
+{"text": "call me 6O51405468 now", "gold": [["PHONE", "6O51405468"]], "kind": "letter_O"}
+{"text": "call me 605l405468 now", "gold": [["PHONE", "605l405468"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 0 5 1 4 0 5 4 6 8 now", "gold": [["PHONE", "6 0 5 1 4 0 5 4 6 8"]], "kind": "spaced_digits"}
+{"text": "call me 60514  05468 now", "gold": [["PHONE", "60514  05468"]], "kind": "double_space"}
+{"text": "call me aaru pathu anju onnu naalu pathu anju naalu aaru ettu now", "gold": [["PHONE", "aaru pathu anju onnu naalu pathu anju naalu aaru ettu"]], "kind": "tanglish_words"}
+{"text": "call me 60514 nu solli 05468 now", "gold": [["PHONE", "60514 nu solli 05468"]], "kind": "split_in_text"}
+{"text": "call me 756521568O now", "gold": [["PHONE", "756521568O"]], "kind": "letter_O"}
+{"text": "call me 75652l5681 now", "gold": [["PHONE", "75652l5681"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 5 6 5 2 1 5 6 8 1 now", "gold": [["PHONE", "7 5 6 5 2 1 5 6 8 1"]], "kind": "spaced_digits"}
+{"text": "call me 75652  15681 now", "gold": [["PHONE", "75652  15681"]], "kind": "double_space"}
+{"text": "call me ezhu anju aaru anju rendu onnu anju aaru ettu onnu now", "gold": [["PHONE", "ezhu anju aaru anju rendu onnu anju aaru ettu onnu"]], "kind": "tanglish_words"}
+{"text": "call me 75652 nu solli 15681 now", "gold": [["PHONE", "75652 nu solli 15681"]], "kind": "split_in_text"}
+{"text": "call me 7O96790422 now", "gold": [["PHONE", "7O96790422"]], "kind": "letter_O"}
+{"text": "call me 709679042l now", "gold": [["PHONE", "709679042l"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 0 9 6 7 9 0 4 2 2 now", "gold": [["PHONE", "7 0 9 6 7 9 0 4 2 2"]], "kind": "spaced_digits"}
+{"text": "call me 70967  90422 now", "gold": [["PHONE", "70967  90422"]], "kind": "double_space"}
+{"text": "call me ezhu pathu onbadhu aaru ezhu onbadhu pathu naalu rendu rendu now", "gold": [["PHONE", "ezhu pathu onbadhu aaru ezhu onbadhu pathu naalu rendu rendu"]], "kind": "tanglish_words"}
+{"text": "call me 70967 nu solli 90422 now", "gold": [["PHONE", "70967 nu solli 90422"]], "kind": "split_in_text"}
+{"text": "call me 911332288O now", "gold": [["PHONE", "911332288O"]], "kind": "letter_O"}
+{"text": "call me 9l13322889 now", "gold": [["PHONE", "9l13322889"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 1 1 3 3 2 2 8 8 9 now", "gold": [["PHONE", "9 1 1 3 3 2 2 8 8 9"]], "kind": "spaced_digits"}
+{"text": "call me 91133  22889 now", "gold": [["PHONE", "91133  22889"]], "kind": "double_space"}
+{"text": "call me onbadhu onnu onnu moonu moonu rendu rendu ettu ettu onbadhu now", "gold": [["PHONE", "onbadhu onnu onnu moonu moonu rendu rendu ettu ettu onbadhu"]], "kind": "tanglish_words"}
+{"text": "call me 91133 nu solli 22889 now", "gold": [["PHONE", "91133 nu solli 22889"]], "kind": "split_in_text"}
+{"text": "call me 87254596O6 now", "gold": [["PHONE", "87254596O6"]], "kind": "letter_O"}
+{"text": "call me 872545960l now", "gold": [["PHONE", "872545960l"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 7 2 5 4 5 9 6 0 6 now", "gold": [["PHONE", "8 7 2 5 4 5 9 6 0 6"]], "kind": "spaced_digits"}
+{"text": "call me 87254  59606 now", "gold": [["PHONE", "87254  59606"]], "kind": "double_space"}
+{"text": "call me ettu ezhu rendu anju naalu anju onbadhu aaru pathu aaru now", "gold": [["PHONE", "ettu ezhu rendu anju naalu anju onbadhu aaru pathu aaru"]], "kind": "tanglish_words"}
+{"text": "call me 87254 nu solli 59606 now", "gold": [["PHONE", "87254 nu solli 59606"]], "kind": "split_in_text"}
+{"text": "call me 739912971O now", "gold": [["PHONE", "739912971O"]], "kind": "letter_O"}
+{"text": "call me 7399l29710 now", "gold": [["PHONE", "7399l29710"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 3 9 9 1 2 9 7 1 0 now", "gold": [["PHONE", "7 3 9 9 1 2 9 7 1 0"]], "kind": "spaced_digits"}
+{"text": "call me 73991  29710 now", "gold": [["PHONE", "73991  29710"]], "kind": "double_space"}
+{"text": "call me ezhu moonu onbadhu onbadhu onnu rendu onbadhu ezhu onnu pathu now", "gold": [["PHONE", "ezhu moonu onbadhu onbadhu onnu rendu onbadhu ezhu onnu pathu"]], "kind": "tanglish_words"}
+{"text": "call me 73991 nu solli 29710 now", "gold": [["PHONE", "73991 nu solli 29710"]], "kind": "split_in_text"}
+{"text": "call me 748171752O now", "gold": [["PHONE", "748171752O"]], "kind": "letter_O"}
+{"text": "call me 748l717524 now", "gold": [["PHONE", "748l717524"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 4 8 1 7 1 7 5 2 4 now", "gold": [["PHONE", "7 4 8 1 7 1 7 5 2 4"]], "kind": "spaced_digits"}
+{"text": "call me 74817  17524 now", "gold": [["PHONE", "74817  17524"]], "kind": "double_space"}
+{"text": "call me ezhu naalu ettu onnu ezhu onnu ezhu anju rendu naalu now", "gold": [["PHONE", "ezhu naalu ettu onnu ezhu onnu ezhu anju rendu naalu"]], "kind": "tanglish_words"}
+{"text": "call me 74817 nu solli 17524 now", "gold": [["PHONE", "74817 nu solli 17524"]], "kind": "split_in_text"}
+{"text": "call me 714955112O now", "gold": [["PHONE", "714955112O"]], "kind": "letter_O"}
+{"text": "call me 7l49551127 now", "gold": [["PHONE", "7l49551127"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 1 4 9 5 5 1 1 2 7 now", "gold": [["PHONE", "7 1 4 9 5 5 1 1 2 7"]], "kind": "spaced_digits"}
+{"text": "call me 71495  51127 now", "gold": [["PHONE", "71495  51127"]], "kind": "double_space"}
+{"text": "call me ezhu onnu naalu onbadhu anju anju onnu onnu rendu ezhu now", "gold": [["PHONE", "ezhu onnu naalu onbadhu anju anju onnu onnu rendu ezhu"]], "kind": "tanglish_words"}
+{"text": "call me 71495 nu solli 51127 now", "gold": [["PHONE", "71495 nu solli 51127"]], "kind": "split_in_text"}
+{"text": "call me 87472197O5 now", "gold": [["PHONE", "87472197O5"]], "kind": "letter_O"}
+{"text": "call me 87472l9705 now", "gold": [["PHONE", "87472l9705"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 7 4 7 2 1 9 7 0 5 now", "gold": [["PHONE", "8 7 4 7 2 1 9 7 0 5"]], "kind": "spaced_digits"}
+{"text": "call me 87472  19705 now", "gold": [["PHONE", "87472  19705"]], "kind": "double_space"}
+{"text": "call me ettu ezhu naalu ezhu rendu onnu onbadhu ezhu pathu anju now", "gold": [["PHONE", "ettu ezhu naalu ezhu rendu onnu onbadhu ezhu pathu anju"]], "kind": "tanglish_words"}
+{"text": "call me 87472 nu solli 19705 now", "gold": [["PHONE", "87472 nu solli 19705"]], "kind": "split_in_text"}
+{"text": "call me 866927589O now", "gold": [["PHONE", "866927589O"]], "kind": "letter_O"}
+{"text": "call me 866927589l now", "gold": [["PHONE", "866927589l"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 6 6 9 2 7 5 8 9 5 now", "gold": [["PHONE", "8 6 6 9 2 7 5 8 9 5"]], "kind": "spaced_digits"}
+{"text": "call me 86692  75895 now", "gold": [["PHONE", "86692  75895"]], "kind": "double_space"}
+{"text": "call me ettu aaru aaru onbadhu rendu ezhu anju ettu onbadhu anju now", "gold": [["PHONE", "ettu aaru aaru onbadhu rendu ezhu anju ettu onbadhu anju"]], "kind": "tanglish_words"}
+{"text": "call me 86692 nu solli 75895 now", "gold": [["PHONE", "86692 nu solli 75895"]], "kind": "split_in_text"}
+{"text": "call me 816874O903 now", "gold": [["PHONE", "816874O903"]], "kind": "letter_O"}
+{"text": "call me 8l68740903 now", "gold": [["PHONE", "8l68740903"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 1 6 8 7 4 0 9 0 3 now", "gold": [["PHONE", "8 1 6 8 7 4 0 9 0 3"]], "kind": "spaced_digits"}
+{"text": "call me 81687  40903 now", "gold": [["PHONE", "81687  40903"]], "kind": "double_space"}
+{"text": "call me ettu onnu aaru ettu ezhu naalu pathu onbadhu pathu moonu now", "gold": [["PHONE", "ettu onnu aaru ettu ezhu naalu pathu onbadhu pathu moonu"]], "kind": "tanglish_words"}
+{"text": "call me 81687 nu solli 40903 now", "gold": [["PHONE", "81687 nu solli 40903"]], "kind": "split_in_text"}
+{"text": "call me 621462961O now", "gold": [["PHONE", "621462961O"]], "kind": "letter_O"}
+{"text": "call me 62l4629613 now", "gold": [["PHONE", "62l4629613"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 2 1 4 6 2 9 6 1 3 now", "gold": [["PHONE", "6 2 1 4 6 2 9 6 1 3"]], "kind": "spaced_digits"}
+{"text": "call me 62146  29613 now", "gold": [["PHONE", "62146  29613"]], "kind": "double_space"}
+{"text": "call me aaru rendu onnu naalu aaru rendu onbadhu aaru onnu moonu now", "gold": [["PHONE", "aaru rendu onnu naalu aaru rendu onbadhu aaru onnu moonu"]], "kind": "tanglish_words"}
+{"text": "call me 62146 nu solli 29613 now", "gold": [["PHONE", "62146 nu solli 29613"]], "kind": "split_in_text"}
+{"text": "call me 971577871O now", "gold": [["PHONE", "971577871O"]], "kind": "letter_O"}
+{"text": "call me 97l5778711 now", "gold": [["PHONE", "97l5778711"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 7 1 5 7 7 8 7 1 1 now", "gold": [["PHONE", "9 7 1 5 7 7 8 7 1 1"]], "kind": "spaced_digits"}
+{"text": "call me 97157  78711 now", "gold": [["PHONE", "97157  78711"]], "kind": "double_space"}
+{"text": "call me onbadhu ezhu onnu anju ezhu ezhu ettu ezhu onnu onnu now", "gold": [["PHONE", "onbadhu ezhu onnu anju ezhu ezhu ettu ezhu onnu onnu"]], "kind": "tanglish_words"}
+{"text": "call me 97157 nu solli 78711 now", "gold": [["PHONE", "97157 nu solli 78711"]], "kind": "split_in_text"}
+{"text": "call me 716636515O now", "gold": [["PHONE", "716636515O"]], "kind": "letter_O"}
+{"text": "call me 7l66365155 now", "gold": [["PHONE", "7l66365155"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 1 6 6 3 6 5 1 5 5 now", "gold": [["PHONE", "7 1 6 6 3 6 5 1 5 5"]], "kind": "spaced_digits"}
+{"text": "call me 71663  65155 now", "gold": [["PHONE", "71663  65155"]], "kind": "double_space"}
+{"text": "call me ezhu onnu aaru aaru moonu aaru anju onnu anju anju now", "gold": [["PHONE", "ezhu onnu aaru aaru moonu aaru anju onnu anju anju"]], "kind": "tanglish_words"}
+{"text": "call me 71663 nu solli 65155 now", "gold": [["PHONE", "71663 nu solli 65155"]], "kind": "split_in_text"}
+{"text": "call me 937147O827 now", "gold": [["PHONE", "937147O827"]], "kind": "letter_O"}
+{"text": "call me 937l470827 now", "gold": [["PHONE", "937l470827"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 3 7 1 4 7 0 8 2 7 now", "gold": [["PHONE", "9 3 7 1 4 7 0 8 2 7"]], "kind": "spaced_digits"}
+{"text": "call me 93714  70827 now", "gold": [["PHONE", "93714  70827"]], "kind": "double_space"}
+{"text": "call me onbadhu moonu ezhu onnu naalu ezhu pathu ettu rendu ezhu now", "gold": [["PHONE", "onbadhu moonu ezhu onnu naalu ezhu pathu ettu rendu ezhu"]], "kind": "tanglish_words"}
+{"text": "call me 93714 nu solli 70827 now", "gold": [["PHONE", "93714 nu solli 70827"]], "kind": "split_in_text"}
+{"text": "call me 7359O96056 now", "gold": [["PHONE", "7359O96056"]], "kind": "letter_O"}
+{"text": "call me 735909605l now", "gold": [["PHONE", "735909605l"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 3 5 9 0 9 6 0 5 6 now", "gold": [["PHONE", "7 3 5 9 0 9 6 0 5 6"]], "kind": "spaced_digits"}
+{"text": "call me 73590  96056 now", "gold": [["PHONE", "73590  96056"]], "kind": "double_space"}
+{"text": "call me ezhu moonu anju onbadhu pathu onbadhu aaru pathu anju aaru now", "gold": [["PHONE", "ezhu moonu anju onbadhu pathu onbadhu aaru pathu anju aaru"]], "kind": "tanglish_words"}
+{"text": "call me 73590 nu solli 96056 now", "gold": [["PHONE", "73590 nu solli 96056"]], "kind": "split_in_text"}
+{"text": "call me 93O3064421 now", "gold": [["PHONE", "93O3064421"]], "kind": "letter_O"}
+{"text": "call me 930306442l now", "gold": [["PHONE", "930306442l"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 3 0 3 0 6 4 4 2 1 now", "gold": [["PHONE", "9 3 0 3 0 6 4 4 2 1"]], "kind": "spaced_digits"}
+{"text": "call me 93030  64421 now", "gold": [["PHONE", "93030  64421"]], "kind": "double_space"}
+{"text": "call me onbadhu moonu pathu moonu pathu aaru naalu naalu rendu onnu now", "gold": [["PHONE", "onbadhu moonu pathu moonu pathu aaru naalu naalu rendu onnu"]], "kind": "tanglish_words"}
+{"text": "call me 93030 nu solli 64421 now", "gold": [["PHONE", "93030 nu solli 64421"]], "kind": "split_in_text"}
+{"text": "call me 714614768O now", "gold": [["PHONE", "714614768O"]], "kind": "letter_O"}
+{"text": "call me 7l46147683 now", "gold": [["PHONE", "7l46147683"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 1 4 6 1 4 7 6 8 3 now", "gold": [["PHONE", "7 1 4 6 1 4 7 6 8 3"]], "kind": "spaced_digits"}
+{"text": "call me 71461  47683 now", "gold": [["PHONE", "71461  47683"]], "kind": "double_space"}
+{"text": "call me ezhu onnu naalu aaru onnu naalu ezhu aaru ettu moonu now", "gold": [["PHONE", "ezhu onnu naalu aaru onnu naalu ezhu aaru ettu moonu"]], "kind": "tanglish_words"}
+{"text": "call me 71461 nu solli 47683 now", "gold": [["PHONE", "71461 nu solli 47683"]], "kind": "split_in_text"}
+{"text": "call me 82O1654235 now", "gold": [["PHONE", "82O1654235"]], "kind": "letter_O"}
+{"text": "call me 820l654235 now", "gold": [["PHONE", "820l654235"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 2 0 1 6 5 4 2 3 5 now", "gold": [["PHONE", "8 2 0 1 6 5 4 2 3 5"]], "kind": "spaced_digits"}
+{"text": "call me 82016  54235 now", "gold": [["PHONE", "82016  54235"]], "kind": "double_space"}
+{"text": "call me ettu rendu pathu onnu aaru anju naalu rendu moonu anju now", "gold": [["PHONE", "ettu rendu pathu onnu aaru anju naalu rendu moonu anju"]], "kind": "tanglish_words"}
+{"text": "call me 82016 nu solli 54235 now", "gold": [["PHONE", "82016 nu solli 54235"]], "kind": "split_in_text"}
+{"text": "call me 977826596O now", "gold": [["PHONE", "977826596O"]], "kind": "letter_O"}
+{"text": "call me 977826596l now", "gold": [["PHONE", "977826596l"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 7 7 8 2 6 5 9 6 0 now", "gold": [["PHONE", "9 7 7 8 2 6 5 9 6 0"]], "kind": "spaced_digits"}
+{"text": "call me 97782  65960 now", "gold": [["PHONE", "97782  65960"]], "kind": "double_space"}
+{"text": "call me onbadhu ezhu ezhu ettu rendu aaru anju onbadhu aaru pathu now", "gold": [["PHONE", "onbadhu ezhu ezhu ettu rendu aaru anju onbadhu aaru pathu"]], "kind": "tanglish_words"}
+{"text": "call me 97782 nu solli 65960 now", "gold": [["PHONE", "97782 nu solli 65960"]], "kind": "split_in_text"}
+{"text": "call me 7199255O27 now", "gold": [["PHONE", "7199255O27"]], "kind": "letter_O"}
+{"text": "call me 7l99255027 now", "gold": [["PHONE", "7l99255027"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 1 9 9 2 5 5 0 2 7 now", "gold": [["PHONE", "7 1 9 9 2 5 5 0 2 7"]], "kind": "spaced_digits"}
+{"text": "call me 71992  55027 now", "gold": [["PHONE", "71992  55027"]], "kind": "double_space"}
+{"text": "call me ezhu onnu onbadhu onbadhu rendu anju anju pathu rendu ezhu now", "gold": [["PHONE", "ezhu onnu onbadhu onbadhu rendu anju anju pathu rendu ezhu"]], "kind": "tanglish_words"}
+{"text": "call me 71992 nu solli 55027 now", "gold": [["PHONE", "71992 nu solli 55027"]], "kind": "split_in_text"}
+{"text": "call me 7751648O72 now", "gold": [["PHONE", "7751648O72"]], "kind": "letter_O"}
+{"text": "call me 775l648072 now", "gold": [["PHONE", "775l648072"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 7 5 1 6 4 8 0 7 2 now", "gold": [["PHONE", "7 7 5 1 6 4 8 0 7 2"]], "kind": "spaced_digits"}
+{"text": "call me 77516  48072 now", "gold": [["PHONE", "77516  48072"]], "kind": "double_space"}
+{"text": "call me ezhu ezhu anju onnu aaru naalu ettu pathu ezhu rendu now", "gold": [["PHONE", "ezhu ezhu anju onnu aaru naalu ettu pathu ezhu rendu"]], "kind": "tanglish_words"}
+{"text": "call me 77516 nu solli 48072 now", "gold": [["PHONE", "77516 nu solli 48072"]], "kind": "split_in_text"}
+{"text": "call me 991O336829 now", "gold": [["PHONE", "991O336829"]], "kind": "letter_O"}
+{"text": "call me 99l0336829 now", "gold": [["PHONE", "99l0336829"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 9 1 0 3 3 6 8 2 9 now", "gold": [["PHONE", "9 9 1 0 3 3 6 8 2 9"]], "kind": "spaced_digits"}
+{"text": "call me 99103  36829 now", "gold": [["PHONE", "99103  36829"]], "kind": "double_space"}
+{"text": "call me onbadhu onbadhu onnu pathu moonu moonu aaru ettu rendu onbadhu now", "gold": [["PHONE", "onbadhu onbadhu onnu pathu moonu moonu aaru ettu rendu onbadhu"]], "kind": "tanglish_words"}
+{"text": "call me 99103 nu solli 36829 now", "gold": [["PHONE", "99103 nu solli 36829"]], "kind": "split_in_text"}
+{"text": "call me 935339O550 now", "gold": [["PHONE", "935339O550"]], "kind": "letter_O"}
+{"text": "call me 935339055l now", "gold": [["PHONE", "935339055l"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 3 5 3 3 9 0 5 5 0 now", "gold": [["PHONE", "9 3 5 3 3 9 0 5 5 0"]], "kind": "spaced_digits"}
+{"text": "call me 93533  90550 now", "gold": [["PHONE", "93533  90550"]], "kind": "double_space"}
+{"text": "call me onbadhu moonu anju moonu moonu onbadhu pathu anju anju pathu now", "gold": [["PHONE", "onbadhu moonu anju moonu moonu onbadhu pathu anju anju pathu"]], "kind": "tanglish_words"}
+{"text": "call me 93533 nu solli 90550 now", "gold": [["PHONE", "93533 nu solli 90550"]], "kind": "split_in_text"}
+{"text": "call me 848177665O now", "gold": [["PHONE", "848177665O"]], "kind": "letter_O"}
+{"text": "call me 848l776655 now", "gold": [["PHONE", "848l776655"]], "kind": "letter_l_for_1"}
+{"text": "call me 8 4 8 1 7 7 6 6 5 5 now", "gold": [["PHONE", "8 4 8 1 7 7 6 6 5 5"]], "kind": "spaced_digits"}
+{"text": "call me 84817  76655 now", "gold": [["PHONE", "84817  76655"]], "kind": "double_space"}
+{"text": "call me ettu naalu ettu onnu ezhu ezhu aaru aaru anju anju now", "gold": [["PHONE", "ettu naalu ettu onnu ezhu ezhu aaru aaru anju anju"]], "kind": "tanglish_words"}
+{"text": "call me 84817 nu solli 76655 now", "gold": [["PHONE", "84817 nu solli 76655"]], "kind": "split_in_text"}
+{"text": "call me 985127652O now", "gold": [["PHONE", "985127652O"]], "kind": "letter_O"}
+{"text": "call me 985l276528 now", "gold": [["PHONE", "985l276528"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 8 5 1 2 7 6 5 2 8 now", "gold": [["PHONE", "9 8 5 1 2 7 6 5 2 8"]], "kind": "spaced_digits"}
+{"text": "call me 98512  76528 now", "gold": [["PHONE", "98512  76528"]], "kind": "double_space"}
+{"text": "call me onbadhu ettu anju onnu rendu ezhu aaru anju rendu ettu now", "gold": [["PHONE", "onbadhu ettu anju onnu rendu ezhu aaru anju rendu ettu"]], "kind": "tanglish_words"}
+{"text": "call me 98512 nu solli 76528 now", "gold": [["PHONE", "98512 nu solli 76528"]], "kind": "split_in_text"}
+{"text": "call me 786646491O now", "gold": [["PHONE", "786646491O"]], "kind": "letter_O"}
+{"text": "call me 78664649l1 now", "gold": [["PHONE", "78664649l1"]], "kind": "letter_l_for_1"}
+{"text": "call me 7 8 6 6 4 6 4 9 1 1 now", "gold": [["PHONE", "7 8 6 6 4 6 4 9 1 1"]], "kind": "spaced_digits"}
+{"text": "call me 78664  64911 now", "gold": [["PHONE", "78664  64911"]], "kind": "double_space"}
+{"text": "call me ezhu ettu aaru aaru naalu aaru naalu onbadhu onnu onnu now", "gold": [["PHONE", "ezhu ettu aaru aaru naalu aaru naalu onbadhu onnu onnu"]], "kind": "tanglish_words"}
+{"text": "call me 78664 nu solli 64911 now", "gold": [["PHONE", "78664 nu solli 64911"]], "kind": "split_in_text"}
+{"text": "call me 61O9617981 now", "gold": [["PHONE", "61O9617981"]], "kind": "letter_O"}
+{"text": "call me 6l09617981 now", "gold": [["PHONE", "6l09617981"]], "kind": "letter_l_for_1"}
+{"text": "call me 6 1 0 9 6 1 7 9 8 1 now", "gold": [["PHONE", "6 1 0 9 6 1 7 9 8 1"]], "kind": "spaced_digits"}
+{"text": "call me 61096  17981 now", "gold": [["PHONE", "61096  17981"]], "kind": "double_space"}
+{"text": "call me aaru onnu pathu onbadhu aaru onnu ezhu onbadhu ettu onnu now", "gold": [["PHONE", "aaru onnu pathu onbadhu aaru onnu ezhu onbadhu ettu onnu"]], "kind": "tanglish_words"}
+{"text": "call me 61096 nu solli 17981 now", "gold": [["PHONE", "61096 nu solli 17981"]], "kind": "split_in_text"}
+{"text": "call me 989O463378 now", "gold": [["PHONE", "989O463378"]], "kind": "letter_O"}
+{"text": "call me 989046337l now", "gold": [["PHONE", "989046337l"]], "kind": "letter_l_for_1"}
+{"text": "call me 9 8 9 0 4 6 3 3 7 8 now", "gold": [["PHONE", "9 8 9 0 4 6 3 3 7 8"]], "kind": "spaced_digits"}
+{"text": "call me 98904  63378 now", "gold": [["PHONE", "98904  63378"]], "kind": "double_space"}
+{"text": "call me onbadhu ettu onbadhu pathu naalu aaru moonu moonu ezhu ettu now", "gold": [["PHONE", "onbadhu ettu onbadhu pathu naalu aaru moonu moonu ezhu ettu"]], "kind": "tanglish_words"}
+{"text": "call me 98904 nu solli 63378 now", "gold": [["PHONE", "98904 nu solli 63378"]], "kind": "split_in_text"}

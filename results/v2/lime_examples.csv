@@ -1,0 +1,13 @@
+text,gold,pred,conf,top_words
+kola kandula iruke manavane kolama vdamateThalaivar style,Offensive_Untargetede,Offensive_Untargetede,0.913,kola:0.14; kolama:0.12; iruke:0.05; kandula:0.05; vdamateThalaivar:0.03; style:0.01
+Mass maranam adichi uderware oda odaa vittruva,Offensive_Untargetede,Offensive_Untargetede,0.903,oda:0.22; odaa:0.20; adichi:0.11; uderware:0.10; vittruva:0.09; Mass:-0.02
+Bigil kku adi conform #Kaithidiwali,Offensive_Targeted_Insult_Individual,Offensive_Targeted_Insult_Individual,0.903,Bigil:0.52; Kaithidiwali:0.15; kku:0.04; adi:0.03; conform:-0.02
+vijay konjam moolaiya kozhambittu overa act pannitaaan,Offensive_Targeted_Insult_Individual,Offensive_Targeted_Insult_Individual,0.9,vijay:0.33; moolaiya:0.24; pannitaaan:0.17; overa:0.10; kozhambittu:0.08; konjam:-0.07
+Oththa... Thalaivara kindal panringala... Suyama padapundaiya edungadaa,Offensive_Untargetede,Offensive_Untargetede,0.897,Thalaivara:0.14; Suyama:0.13; Oththa:0.09; edungadaa:0.08; padapundaiya:-0.03; panringala:0.03
+Adhi moonju pundaya pakka mudila Ivan la yen nadikran,Offensive_Targeted_Insult_Individual,Offensive_Targeted_Insult_Individual,0.892,pundaya:0.18; Adhi:0.11; Ivan:0.11; moonju:0.07; mudila:0.07; la:0.04
+Evanukkathu pondatti pullanu family sentiment irunta vishwasam pakka poiru mavane thalaivar kola kandula irukaru,Offensive_Untargetede,Offensive_Untargetede,0.892,kola:0.21; Evanukkathu:0.16; irunta:0.10; kandula:0.09; pondatti:0.05; sentiment:0.05
+Daii Ena da 10million views vanthudichi trending LA varla ena nadakuthu YouTube LA..,Offensive_Untargetede,Offensive_Untargetede,0.892,Daii:0.16; da:0.14; Ena:0.10; trending:0.08; ena:0.08; views:0.06
+Kaithi - like Bigil - comment,Offensive_Untargetede,Offensive_Targeted_Insult_Individual,0.899,Bigil:0.61; Kaithi:0.16; like:0.03; comment:0.01
+To 14k unlikers orutharmela viswasam kaatrathuku eathuku inoruthara asinga paduthuringa,Not_offensive,Offensive_Untargetede,0.895,unlikers:0.09; asinga:0.08; paduthuringa:0.06; eathuku:0.05; 14k:0.04; orutharmela:0.04
+Bigil ku toughuu koduka worth ahh naa padam thaan!!,Offensive_Untargetede,Offensive_Targeted_Insult_Individual,0.894,Bigil:0.67; toughuu:0.07; koduka:-0.02; thaan:0.02; naa:0.01; ahh:0.01
+Ivlo masssaaa la trailer vanthuchuna haters la ayutha sethuduvangala,Offensive_Targeted_Insult_Other,Offensive_Untargetede,0.892,haters:0.37; sethuduvangala:0.14; la:0.05; vanthuchuna:0.05; masssaaa:-0.04; Ivlo:0.03

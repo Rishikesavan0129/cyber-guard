@@ -1,0 +1,9 @@
+type,precision,recall,n_gold
+AADHAAR,1.0,1.0,66
+EMAIL,1.0,1.0,89
+IPV4,1.0,1.0,42
+PAN,1.0,1.0,32
+PHONE,1.0,1.0,241
+PIN,1.0,1.0,47
+PLATE,1.0,1.0,52
+UPI,1.0,1.0,31

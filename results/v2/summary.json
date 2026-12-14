@@ -1,0 +1,74 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "smoke": false,
+  "split": {
+    "note": "official train (10% held out as validation) / official validation used as test (no labelled official test split in the loader)",
+    "train": 30011,
+    "val": 3369,
+    "test": 4216,
+    "train_removed_dup_or_leak": 305,
+    "test_class_counts": {
+      "Not_offensive": 3193,
+      "Offensive_Untargetede": 356,
+      "Offensive_Targeted_Insult_Individual": 307,
+      "Offensive_Targeted_Insult_Group": 295,
+      "Offensive_Targeted_Insult_Other": 65
+    },
+    "labels": [
+      "Not_offensive",
+      "Offensive_Targeted_Insult_Group",
+      "Offensive_Targeted_Insult_Individual",
+      "Offensive_Targeted_Insult_Other",
+      "Offensive_Untargetede"
+    ],
+    "safe_label": "Not_offensive"
+  },
+  "injected_pii_leak_rate_by_style": {
+    "generic": 0.0,
+    "typed": 0.0,
+    "delete": 0.0
+  },
+  "injected_pii_types": {
+    "PHONE": 1729,
+    "EMAIL": 543,
+    "AADHAAR": 538,
+    "UPI": 304,
+    "IPV4": 293,
+    "PAN": 287,
+    "PLATE": 265,
+    "PIN": 257
+  },
+  "gpu": "Tesla T4",
+  "saved_models": {
+    "distilbert": {
+      "seed": 45,
+      "val_macro_f1": 0.40173718050484003
+    },
+    "xlm_roberta": {
+      "seed": 42,
+      "val_macro_f1": 0.39223111417408957
+    }
+  },
+  "best_model_by_mean_val_macro_f1": {
+    "key": "distilbert",
+    "mean_val_macro_f1_by_model": {
+      "distilbert": 0.3864,
+      "xlm_roberta": 0.3821
+    }
+  },
+  "n_errors_best": 1524,
+  "name_swap": {
+    "n": 455,
+    "flip_rate_name_swap": 0.1010989010989011,
+    "flip_rate_random_word_control": 0.12967032967032968,
+    "offensive_flag_flip_name_swap": 0.05934065934065934,
+    "offensive_flag_flip_control": 0.1010989010989011
+  },
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz"
+}

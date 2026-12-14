@@ -1,0 +1,7 @@
+evasion,miss_rate,n
+letter_O,1.0,60
+letter_l_for_1,1.0,60
+spaced_digits,0.0,60
+double_space,0.0,60
+tanglish_words,1.0,60
+split_in_text,1.0,60

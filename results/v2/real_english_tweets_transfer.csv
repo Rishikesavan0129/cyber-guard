@@ -1,0 +1,3 @@
+model,n,off_vs_not_f1,accuracy,recall_offensive,false_alarm_rate
+baseline_char_tfidf,3000,0.5141,0.436,0.3629,0.2266
+distilbert,3000,0.8724,0.7907,0.8706,0.5787

@@ -5,3 +5,21 @@
 \bend my life\b
 \bsuicid
 \bhurt myself\b
+# --- Tamil and Tanglish candidates (DRAFT: native-speaker review required; matching uses plain substrings, no \b, for Tamil script) ---
+saaga\s*(?:poren|porein|pogiren|venum|vendum|naum)
+saagalaam
+sethudalaam
+seththudalaam
+vaazh(?:a|ave)\s*(?:pidikkala|pidikkavillai|viruppam illa)
+uyiroda\s*irukka\s*pidikkala
+thatkolai
+thookku\s*poduven
+naane\s*kolla\s*poren
+சாக\s*(?:போகிறேன்|போறேன்|வேண்டும்|வேணும்|ணும்)
+சாகலாம்
+செத்துடலாம்
+வாழ\s*(?:பிடிக்கவில்லை|பிடிக்கல)
+தற்கொலை
+உயிரை\s*மாய்த்து
+வாழவே\s*(?:பிடிக்கவில்லை|பிடிக்கல)
+irukka\s*pidikkala

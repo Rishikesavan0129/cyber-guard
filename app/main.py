@@ -1,9 +1,6 @@
 import logging
 import os
-import re
-import time
 from contextlib import asynccontextmanager
-from pathlib import Path
 from typing import List, Optional
 
 from fastapi import Depends, FastAPI, HTTPException, Request
@@ -12,20 +9,11 @@ from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 from slowapi.util import get_remote_address
 
-from app.model import SAFE_LABEL, load_classifier
-from app.normalize import normalize_text
-from app.pii import redact
+from app.model import load_classifier
+from app.pipeline import Pipeline
 from app.security import check_credentials, create_token, verify
 
 log = logging.getLogger("cyberguard")          # never log comment text, only metadata
-
-
-def _load_patterns() -> List[re.Pattern]:
-    path = Path(os.getenv("ESCALATION_FILE", "config/escalation_patterns.txt"))
-    if not path.exists():
-        return []
-    lines = [l.strip() for l in path.read_text(encoding="utf-8").splitlines()]
-    return [re.compile(l, re.I) for l in lines if l and not l.startswith("#")]
 
 
 class Comment(BaseModel):
@@ -46,16 +34,16 @@ class Result(BaseModel):
     action: str
     source: str
     ms: float
+    stages: List[dict] = []
 
 
 def create_app(rate_limit: Optional[str] = None) -> FastAPI:
     rate = rate_limit or os.getenv("RATE_LIMIT", "30/minute")
     limiter = Limiter(key_func=get_remote_address)
-    patterns = _load_patterns()
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
-        app.state.clf = load_classifier()
+        app.state.pipe = Pipeline(load_classifier())
         yield
 
     app = FastAPI(title="CyberGuard", lifespan=lifespan)
@@ -76,20 +64,10 @@ def create_app(rate_limit: Optional[str] = None) -> FastAPI:
     @app.post("/moderate", response_model=Result)
     @limiter.limit(rate)
     def moderate(request: Request, body: Comment, user=Depends(verify)):
-        t0 = time.perf_counter()
-        clean, found = redact(body.text)              # 1. hide personal data first
-        escalate = any(p.search(clean) for p in patterns)
-        label, conf = request.app.state.clf.predict(normalize_text(clean))   # 2. then classify
-        if escalate:
-            action = "ESCALATE_TO_HUMAN"
-        elif label != SAFE_LABEL:
-            action = "FLAG_FOR_REVIEW"
-        else:
-            action = "ALLOW"
-        ms = round((time.perf_counter() - t0) * 1000, 2)
-        log.info("source=%s label=%s action=%s pii=%d ms=%s", body.source, label, action, len(found), ms)
-        return Result(clean_text=clean, pii_types=found, label=label, confidence=round(conf, 3),
-                      action=action, source=body.source, ms=ms)
+        out = request.app.state.pipe.run(body.text)
+        log.info("source=%s label=%s action=%s pii=%d ms=%s", body.source, out["label"], out["action"],
+                 len(out["pii_types"]), out["ms"])
+        return Result(source=body.source, **out)
 
     return app
 

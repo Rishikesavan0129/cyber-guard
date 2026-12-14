@@ -1,0 +1,9 @@
+model,platform_pairs,text,off_vs_not_f1,accuracy,n,flip_rate_vs_plain
+baseline_char_tfidf,twitter,plain,0.88,0.89,300,
+baseline_char_tfidf,instagram,plain,0.88,0.89,300,
+baseline_char_tfidf,twitter,styled,0.6726,0.7533,300,0.1633
+baseline_char_tfidf,instagram,styled,0.7333,0.7867,300,0.1233
+distilbert,twitter,plain,0.9231,0.9267,300,
+distilbert,instagram,plain,0.9231,0.9267,300,
+distilbert,twitter,styled,0.8718,0.8833,300,0.05
+distilbert,instagram,styled,0.8777,0.8867,300,0.04

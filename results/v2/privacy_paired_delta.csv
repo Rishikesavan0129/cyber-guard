@@ -1,0 +1,6 @@
+,orig+redact,orig+redact,pii_delete,pii_delete,pii_generic,pii_generic,pii_typed,pii_typed,pii_visible,pii_visible
+,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,
+baseline_char_tfidf,-0.0001,,0.0,,-0.0227,,-0.0029,,-0.0151,
+distilbert,0.0001,0.0001,0.0002,0.0013,-0.0054,0.0052,-0.0031,0.0057,-0.0125,0.0049
+xlm_roberta,0.0001,0.0001,-0.0003,0.0005,0.0067,0.0075,-0.0015,0.0038,-0.002,0.0042

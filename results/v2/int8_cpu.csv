@@ -1,0 +1,3 @@
+model,precision,size_mb,p50_ms,p95_ms,n_test_subset,macro_f1,accuracy,off_vs_not_f1
+distilbert,fp32,267.9,44.09,58.72,2000,0.3629,0.6425,0.6018
+distilbert,int8_dynamic,138.7,16.11,30.44,2000,0.3742,0.6935,0.5986

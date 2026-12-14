@@ -45,3 +45,10 @@ def test_rate_limit():
         h = auth(c)
         codes = [c.post("/moderate", json={"text": "hello"}, headers=h).status_code for _ in range(8)]
         assert codes.count(200) == 5 and codes.count(429) == 3
+
+
+def test_stage_trace_has_no_original_text():
+    with TestClient(create_app()) as c:
+        d = c.post("/moderate", json={"text": "mail me a@b.com"}, headers=auth(c)).json()
+        assert [s["stage"] for s in d["stages"]] == ["redact", "escalate", "normalize", "classify", "decide"]
+        assert "a@b.com" not in str(d)

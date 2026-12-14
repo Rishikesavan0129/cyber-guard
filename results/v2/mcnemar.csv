@@ -1,0 +1,6 @@
+a,b,seed,a_only_correct,b_only_correct,p_value
+distilbert,xlm_roberta,42,356,420,0.0237
+distilbert,xlm_roberta,43,465,382,0.0048
+distilbert,xlm_roberta,44,444,367,0.0076
+distilbert,xlm_roberta,45,341,435,0.0008
+distilbert,xlm_roberta,46,385,415,0.3052

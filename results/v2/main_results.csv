@@ -1,0 +1,6 @@
+,macro_f1,macro_f1,accuracy,accuracy,off_vs_not_f1,off_vs_not_f1,n_seeds
+,mean,std,mean,std,mean,std,
+model,,,,,,,
+baseline_char_tfidf,0.4117,,0.6831,,0.6482,,1
+distilbert,0.3668,0.0042,0.6379,0.0047,0.6088,0.0052,5
+xlm_roberta,0.3661,0.0116,0.6392,0.022,0.6171,0.0157,5
