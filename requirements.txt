@@ -3,5 +3,3 @@ uvicorn[standard]>=0.29
 pydantic>=2.6
 pyjwt>=2.8
 slowapi>=0.1.9
-streamlit>=1.33
-requests>=2.31

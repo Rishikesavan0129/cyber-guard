@@ -2,17 +2,13 @@ services:
   api:
     build: .
     env_file: .env
+    environment:
+      - AUDIT_DB=/srv/audit/audit.db
     volumes:
       - ./models:/srv/models:ro
+      - audit_data:/srv/audit
     ports:
       - "8000:8000"
-  dashboard:
-    build: .
-    command: ["streamlit", "run", "dashboard/app.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
-    env_file: .env
-    environment:
-      - API_URL=http://api:8000
-    ports:
-      - "8501:8501"
-    depends_on:
-      - api
+    restart: unless-stopped
+volumes:
+  audit_data:

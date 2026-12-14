@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CyberGuard · Moderation console</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">◈</span><b>CyberGuard</b><span class="sub">Moderation console</span></div>
+  <div id="who" class="who" hidden><span id="whoName"></span><button id="logout" class="ghost">Sign out</button></div>
+</header>
+<main>
+  <section id="login" class="card narrow">
+    <h2>Sign in</h2>
+    <label>Username<input id="u" autocomplete="username"></label>
+    <label>Password<input id="p" type="password" autocomplete="current-password"></label>
+    <button id="loginBtn" class="primary">Sign in</button>
+    <p id="loginErr" class="err" role="alert"></p>
+  </section>
+
+  <div id="app" hidden>
+    <div id="stats" class="stats"></div>
+    <nav class="tabs" role="tablist">
+      <button data-tab="try" class="on">Test a comment</button>
+      <button data-tab="queue">Review queue <span id="qn" class="pill">0</span></button>
+      <button data-tab="audit">Audit trail</button>
+    </nav>
+
+    <section id="tab-try" class="tab">
+      <div class="card">
+        <label>Comment <span class="hint">Tamil, Tanglish or English · up to 2,000 characters</span>
+          <textarea id="text" rows="3" maxlength="2000" placeholder="Type or paste a comment"></textarea></label>
+        <div class="row">
+          <label class="inline">Source
+            <select id="source"><option>generic</option><option>twitter</option><option>instagram</option></select></label>
+          <button id="run" class="primary">Run pipeline</button>
+          <span id="runErr" class="err"></span>
+        </div>
+      </div>
+      <div id="result" hidden>
+        <div id="pipe" class="pipe"></div>
+        <div class="card">
+          <div class="row between"><h3>What the model saw</h3><span id="actionBadge"></span></div>
+          <p id="seen" class="seen"></p>
+          <p id="escNote" class="note" hidden>This is a routing rule, not a diagnosis. A trained person decides what happens next.</p>
+          <p class="hint">The original text is never stored. Only this redacted version enters the audit log.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-queue" class="tab" hidden>
+      <div class="row between"><h3>Waiting for a human decision</h3><button id="refreshQ" class="ghost">Refresh</button></div>
+      <div id="queue"></div>
+    </section>
+
+    <section id="tab-audit" class="tab" hidden>
+      <div class="row between">
+        <h3>Decision history</h3>
+        <div class="row"><button id="verify" class="ghost">Verify log integrity</button><button id="csv" class="ghost">Export CSV</button><button id="refreshA" class="ghost">Refresh</button></div>
+      </div>
+      <p id="verifyOut" class="note" hidden></p>
+      <div class="scroll"><table id="auditTable"></table></div>
+    </section>
+  </div>
+</main>
+<footer>The system recommends; a human decides. Redaction is a regex pipeline and misses some formats.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

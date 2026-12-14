@@ -51,12 +51,12 @@ This puts random secret values in `.env`. Never share or upload `.env` (it is al
 ```bash
 docker compose up --build
 ```
-The first time takes **10 to 30 minutes** (downloads about 1 GB). Leave the window open. It is ready when you see `Uvicorn running on http://0.0.0.0:8000` and a Streamlit address.
+The first time takes **10 to 30 minutes** (downloads about 1 GB). Leave the window open. It is ready when you see `Uvicorn running on http://0.0.0.0:8000`.
 
 If a download times out, run the same command again. It continues.
 
 ### Step 4. Try it
-Open **http://localhost:8501** in your browser. Type **one comment per box** and click **Check**:
+Open **http://localhost:8000** in your browser, sign in with the username and password from your `.env`, type one comment and click **Run pipeline**:
 
 | Type this | You should see |
 | :--- | :--- |
@@ -119,8 +119,8 @@ Expected: `9 passed`, and Bandit reports no issues.
 | `docker: command not found` | Docker Desktop, Settings, Resources, WSL integration: switch your distro on, Apply & restart, open a new terminal |
 | Download times out | Run `docker compose up --build` again |
 | `Model folder 'models/best' not found` | Run `git lfs pull`, then check `ls -lh models/best` (model.safetensors about 130 MB) |
-| Page does not open | Wait until the terminal shows `Uvicorn running` and the Streamlit address |
-| "Port already in use" | Stop other programs on ports 8000 or 8501, or run `docker compose down` first |
+| Page does not open | Wait until the terminal shows `Uvicorn running` |
+| "Port already in use" | Stop other programs on port 8000, or run `docker compose down` first |
 | "Rate limit reached" | Wait one minute (the limit is 30 checks per minute) |
 | `KeyError: JWT_SECRET` or login fails | `.env` is missing or empty: repeat Step 2 |
 
@@ -131,7 +131,7 @@ Expected: `9 passed`, and Bandit reports no issues.
 | Path | Purpose |
 | :--- | :--- |
 | `app/` | The service: login, rate limit, personal-data hiding, classifier |
-| `dashboard/` | The web page (Streamlit) |
+| `app/static/` | The moderation console (HTML, CSS, JavaScript; served by the API at `/`) |
 | `config/escalation_patterns.txt` | Wording that sends a comment to a human. Native Tamil speakers should extend it |
 | `tests/` | Automatic tests |
 | `notebooks/` | Training notebooks (Kaggle) |
@@ -150,3 +150,19 @@ Expected: `9 passed`, and Bandit reports no issues.
 
 ## Credits
 Dataset: DravidianCodeMix / `offenseval_dravidian` (public, human-annotated). Cite the dataset's original paper and confirm its licence before publishing results.
+
+## Moderation console
+
+The API serves the console at `/`. Sign in with the credentials from `.env`.
+
+![Pipeline view](docs/img/pipeline.png)
+*Each comment passes five timed stages. Personal data is hidden before classification.*
+
+![Self-harm routing](docs/img/escalation.png)
+*A self-harm phrase routes the comment to a human. This is a routing rule, not a diagnosis.*
+
+![Review queue](docs/img/queue.png)
+*Escalations come first. A moderator decides.*
+
+![Audit trail](docs/img/audit.png)
+*Every decision is logged in a hash-chained table. Only the redacted text is stored.*
