@@ -166,3 +166,5 @@ The API serves the console at `/`. Sign in with the credentials from `.env`.
 
 ![Audit trail](docs/img/audit.png)
 *Every decision is logged in a hash-chained table. Only the redacted text is stored.*
+
+Full step-by-step reproduction guide: [docs/REPRODUCE.md](docs/REPRODUCE.md)
